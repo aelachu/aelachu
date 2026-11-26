@@ -1,6 +1,6 @@
 # Hi, I'm Anika 👋
 
-MSc student in **Finance and Data Science** at the University of Zurich.
+Master student in **Finance and Data Science** at the University of Zurich.
 I'm interested in quantitative finance, risk modelling and machine learning.
 Previously worked at Zürcher Kantonalbank, TWINT and DZ PRIVATBANK.
 
