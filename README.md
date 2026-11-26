@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Anika 👋
 
-<!--
-**aelachu/aelachu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc student in **Finance and Data Science** at the University of Zurich.
+I'm interested in quantitative finance, risk modelling and machine learning.
+Previously worked at Zürcher Kantonalbank, TWINT and DZ PRIVATBANK.
 
-Here are some ideas to get you started:
+## Skills
+- **Languages:** Python (pandas, numpy, scikit-learn), R, SQL, VBA
+- **Methods:** Stochastics, econometrics, time series, Monte Carlo simulation
+- **Interests:** Risk management, derivatives pricing, machine learning in finance
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **VaR Backtesting**: Historical, parametric and Monte Carlo VaR with backtests
+- **Option Pricing**: Black-Scholes vs. Monte Carlo
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/aelachumanapillai)
